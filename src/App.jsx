@@ -2,7 +2,7 @@
 import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar.jsx";   // 👈 "./", no "../"
 import Home from "./pages/Home.jsx";            // 👈 "./", no "../"
-import Contacto from "./pages/Contacto.jsx";    // 👈 "./", no "../"
+import Contacto from "./pages/ContactoTEMP.jsx";    // 👈 "./", no "../"
 
 export default function App() {
   return (
